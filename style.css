@@ -1,0 +1,47 @@
+body {
+  background: #008080;
+  font-family: "MS Sans Serif", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.window {
+  width: 500px;
+  border: 2px solid #000;
+  box-shadow: 4px 4px #444;
+  background: #c0c0c0;
+}
+
+.title-bar {
+  background: navy;
+  color: white;
+  padding: 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.content {
+  padding: 12px;
+  background: #e0e0e0;
+}
+
+textarea, input {
+  width: 100%;
+  font-family: "Courier New", monospace;
+  border: 2px inset #fff;
+  padding: 4px;
+}
+
+button {
+  background: #c0c0c0;
+  border: 2px outset #fff;
+  padding: 4px 8px;
+  margin-right: 6px;
+  font-family: "MS Sans Serif", sans-serif;
+}
+
+button:active {
+  border: 2px inset #fff;
+}

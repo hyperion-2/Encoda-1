@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Encoda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <span>Encoda - Secret Code Creator</span>
+    </div>
+    <div class="content">
+      <label>Passphrase:</label><br>
+      <input type="text" id="passphrase" placeholder="enter passcode"><br><br>
+
+      <label>Text:</label><br>
+      <textarea id="inputText" rows="5" placeholder="type your message"></textarea><br><br>
+
+      <button onclick="encode()">Encode</button>
+      <button onclick="decode()">Decode</button>
+      <button onclick="copyOutput()">Copy</button>
+
+      <h3>Result:</h3>
+      <textarea id="outputText" rows="5" readonly></textarea>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
